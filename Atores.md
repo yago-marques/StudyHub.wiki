@@ -1,6 +1,5 @@
-# Atores
 
-USUÁRIO:
+### USUÁRIO:
 - Se cadastrar
 - Postar um pergunta no fórum
 - Editar sua pergunta
@@ -32,6 +31,6 @@ USUÁRIO:
 
 - Pode se tornar um moderador
 
-MODERADOR (_desejável_):
+### MODERADOR (_desejável_):
 - Aceitar a edição de um resumo (_desejável_)
 - Aceitar a edição de uma solução (_desejável_)
