@@ -1,4 +1,3 @@
-
 ### USUÁRIO:
 - Se cadastrar
 - Postar um pergunta no fórum
@@ -20,7 +19,7 @@
 
 - Postar um resumo (_desejável_)
 - Sugerir uma edição em um resumo (_desejável_)
-- Pesquisar por um resumo
+- Pesquisar por um resumo (_desejável_)
 
 - Criar uma checklist
 - Definir os "pesos" de cada ítem da checklist opcionalmente
@@ -29,7 +28,7 @@
 - Ver a data prevista para completar a lista com base em quantos ítens completa por ciclo
 - Definir o tempo de cada ciclo
 
-- Pode se tornar um moderador
+- Pode se tornar um moderador (_desejável_)
 
 ### MODERADOR (_desejável_):
 - Aceitar a edição de um resumo (_desejável_)
