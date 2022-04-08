@@ -32,6 +32,6 @@ USUÁRIO:
 
 - Pode se tornar um moderador
 
-MODERADOR:
-- Aceitar a edição de um resumo
-- Aceitar a edição de uma solução
+MODERADOR (_desejável_):
+- Aceitar a edição de um resumo (_desejável_)
+- Aceitar a edição de uma solução (_desejável_)
